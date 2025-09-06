@@ -1,0 +1,20 @@
+[
+  {
+    "sender": "customer1@example.com",
+    "subject": "Support needed - cannot access my account",
+    "body": "Hello team, I am unable to log into my account since yesterday. Please fix this immediately.",
+    "date": "2025-09-05 10:30:00"
+  },
+  {
+    "sender": "customer2@example.com",
+    "subject": "Query regarding product price",
+    "body": "Hi, I would like to know if there are any discounts available on your premium plan?",
+    "date": "2025-09-05 11:15:00"
+  },
+  {
+    "sender": "customer3@example.com",
+    "subject": "Request for refund",
+    "body": "Dear support, I purchased the wrong plan by mistake. Can you please process a refund?",
+    "date": "2025-09-05 12:00:00"
+  }
+]
